@@ -1,0 +1,57 @@
+:root {
+  --navy: #1F3864;
+  --gold: #C9A227;
+  --rose: #D88C9A;
+  --bg: #FAF8F5;
+  --text: #2B2B2B;
+  --gray: #6B6B6B;
+  --border: #E4E0D8;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 16px 32px; background: var(--navy); color: white; flex-wrap: wrap; }
+.navbar .brand { color: white; font-weight: 700; font-size: 20px; text-decoration: none; }
+.nav-links a, .nav-links button { color: white; text-decoration: none; margin-left: 18px; background: none; border: none; font: inherit; cursor: pointer; }
+.nav-links a:hover, .nav-links button:hover { color: var(--gold); }
+
+.page { max-width: 1100px; margin: 0 auto; padding: 32px 24px; }
+.page h2 { color: var(--navy); }
+
+.card { background: white; border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.grid.two-col { grid-template-columns: 1fr 1fr; }
+.grid.three-col { grid-template-columns: repeat(3, 1fr); }
+
+.auth-page { display: flex; justify-content: center; padding: 60px 20px; }
+.auth-form { display: flex; flex-direction: column; gap: 10px; width: 340px; background: white; padding: 28px; border-radius: 12px; border: 1px solid var(--border); }
+.auth-form input, .auth-form select, .auth-form button, .filters input, .filters select, .filters button,
+.profile-card input, .profile-card textarea, .profile-card select { padding: 10px; border-radius: 8px; border: 1px solid var(--border); font: inherit; }
+.auth-form button, .filters button.active, button { background: var(--navy); color: white; border: none; cursor: pointer; }
+.filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+
+.profile-card { display: flex; flex-direction: column; gap: 8px; max-width: 480px; }
+.profile-card label { font-size: 13px; color: var(--gray); margin-top: 6px; }
+
+.kanban { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.kanban-col { background: #F1EFE9; border-radius: 12px; padding: 12px; }
+.kanban-card { background: white; border-radius: 8px; padding: 12px; margin-bottom: 10px; border: 1px solid var(--border); }
+.kanban-actions { display: flex; gap: 8px; margin-top: 8px; }
+.kanban-actions button { flex: 1; font-size: 13px; padding: 6px; }
+
+.timeline { border-left: 2px solid var(--gold); padding-left: 20px; }
+.timeline-item { position: relative; margin-bottom: 24px; }
+.timeline-dot { position: absolute; left: -26px; top: 4px; width: 10px; height: 10px; border-radius: 50%; background: var(--gold); }
+
+.outfit-thumb { height: 160px; border-radius: 8px; background-size: cover; background-position: center; background-color: #EEE; margin-bottom: 8px; }
+
+.stat-card { text-align: center; }
+.stat-card h3 { font-size: 32px; color: var(--gold); margin: 0; }
+
+.admin-table { width: 100%; border-collapse: collapse; background: white; }
+.admin-table th, .admin-table td { text-align: left; padding: 10px; border-bottom: 1px solid var(--border); }
+
+.error { color: #C0392B; }
+.empty { color: var(--gray); font-style: italic; }
+.result-card pre { white-space: pre-wrap; font-family: inherit; }
